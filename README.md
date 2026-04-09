@@ -39,7 +39,7 @@ Cada proyecto se encuentra en su propia carpeta y contiene su propio **README** 
 Ejemplo general:
 
 ```bash
-git clone https://github.com/aamotta0/Api_Projects
+git clone git@github.com:aamotta0/Api_Projects.git
 cd nombre-del-proyecto
 npm install
 npm run dev
